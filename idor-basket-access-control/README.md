@@ -74,3 +74,6 @@ Only unauthorized read access was verified during this assessment.
 ## 9. Disclaimer
 
 This assessment was performed exclusively in a local, authorized OWASP Juice Shop lab.
+## Evidence
+
+![IDOR Evidence](idor-evidence.png)
